@@ -1,0 +1,8 @@
+step,rows_left
+Raw Kaggle file,2075
+Drop exact duplicate rows,2075
+Drop players with ambiguous (shared) names,2055
+Drop goalkeepers,1858
+Drop players with no 20/21 minutes,1726
+Keep players with >= 900 minutes,1315
+Drop non-positive market values,1315
