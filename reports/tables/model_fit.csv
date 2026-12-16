@@ -1,0 +1,4 @@
+model,adj_R2,AIC
+Model 1,0.3768,3444.1565
+Model 2,0.412,3371.2374
+Model 2-FE (club),0.7877,2147.922

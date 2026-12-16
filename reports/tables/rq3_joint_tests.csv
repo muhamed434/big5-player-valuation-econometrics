@@ -1,0 +1,4 @@
+position,N,adjR2_base,adjR2_with_metrics,delta_adjR2,joint_chi2,joint_p
+Forward,354,0.3574,0.6126,0.2553,175.7246,0.0
+Midfielder,423,0.4366,0.6157,0.1791,247.748,0.0
+Defender,511,0.3981,0.504,0.106,96.0049,0.0

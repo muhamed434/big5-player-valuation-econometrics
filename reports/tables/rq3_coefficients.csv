@@ -1,0 +1,14 @@
+position,metric,beta_per_SD,pct_per_SD,p,ci_low,ci_high
+Forward,xg_per90,0.4864,62.6514,0.0,0.37,0.6029
+Forward,xa_per90,0.2034,22.5521,0.0032,0.0683,0.3384
+Forward,shots_per90,-0.0537,-5.2269,0.444,-0.1912,0.0838
+Forward,sca_per90,0.177,19.3649,0.0038,0.0573,0.2967
+Midfielder,prog_passes_per90,0.3671,44.3548,0.0,0.2939,0.4403
+Midfielder,sca_per90,0.0691,7.1538,0.3504,-0.0759,0.2141
+Midfielder,xa_per90,0.2025,22.445,0.006,0.0579,0.347
+Midfielder,tackles_per90,0.0504,5.1711,0.2516,-0.0358,0.1366
+Midfielder,interceptions_per90,0.0558,5.7415,0.2038,-0.0303,0.1419
+Defender,tackles_per90,-0.1346,-12.5909,0.0004,-0.2093,-0.0599
+Defender,interceptions_per90,-0.0495,-4.8336,0.2091,-0.1268,0.0278
+Defender,aerial_win_pct,0.1922,21.1952,0.0,0.126,0.2584
+Defender,prog_passes_per90,0.3546,42.5574,0.0,0.2716,0.4376

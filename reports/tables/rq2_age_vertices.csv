@@ -1,0 +1,4 @@
+position,N,beta1,beta2,p_beta2,vertex,vertex_ci_low,vertex_ci_high,boot_concave_share
+Forward,354,0.1275,-0.0039,0.0555,16.3551,-32.6064,22.5619,0.983
+Midfielder,423,0.4776,-0.0111,0.0,21.585,16.7582,23.9259,1.0
+Defender,511,0.4496,-0.0102,0.0,22.117,17.9852,23.9797,1.0

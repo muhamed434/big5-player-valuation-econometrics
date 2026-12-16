@@ -1,0 +1,13 @@
+metric,vs_best,diff_mean,ci_low,ci_high,p
+MAE_M,Baseline (position + league),3.9826,3.3682,4.597,0.0
+MAE_M,LightGBM + per-90,0.0797,-0.1227,0.2822,0.4325
+MAE_M,OLS Model 2 (no per-90),2.6626,2.1353,3.1898,0.0
+MAE_M,OLS Model 2 + per-90,0.7798,0.2679,1.2917,0.0036
+MAE_M,Random Forest + per-90,0.2879,-0.054,0.6297,0.097
+MAE_M,Ridge + per-90 (α by inner CV),0.7767,0.2671,1.2862,0.0036
+RMSE_log,Baseline (position + league),0.3568,0.3114,0.4021,0.0
+RMSE_log,LightGBM + per-90,0.0143,0.0028,0.0258,0.0156
+RMSE_log,OLS Model 2 (no per-90),0.1513,0.1119,0.1908,0.0
+RMSE_log,OLS Model 2 + per-90,0.0051,-0.0203,0.0304,0.6898
+RMSE_log,Random Forest + per-90,0.0317,0.0122,0.0512,0.002
+RMSE_log,Ridge + per-90 (α by inner CV),0.0052,-0.0202,0.0305,0.6854
