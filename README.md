@@ -1,6 +1,7 @@
 # Main Factors Affecting Football Players' Market Value in Big-5 European Leagues
 
 **Authors:** Mukhamedzhan Kadir, Yerkanat Manapuly (School of Digital Technologies, Narxoz University)
+
 **Version:** v2.0.0 (revised after peer review; replaces the v1.0.0 synthetic-data pipeline)
 
 Econometric analysis (log-quadratic OLS with club-clustered standard errors) and machine-learning
